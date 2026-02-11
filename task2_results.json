@@ -1,0 +1,126 @@
+{
+  "strategies_results": {
+    "fixed_no_overlap": {
+      "params": "150/0",
+      "chunks": 18,
+      "avg_distance": 138.94444444444446,
+      "context_recall": 0.2,
+      "details": [
+        {
+          "question": "У якому віці Медді втратила слух?",
+          "answer": "13",
+          "found": true
+        },
+        {
+          "question": "Як називається роман, над яким працює Медді?",
+          "answer": "midnight mass",
+          "found": false
+        },
+        {
+          "question": "Де відбулася світова прем'єра фільму?",
+          "answer": "south by southwest",
+          "found": false
+        },
+        {
+          "question": "Що Медді написала на дверях своєю кров'ю?",
+          "answer": "do it, coward",
+          "found": false
+        },
+        {
+          "question": "Яким предметом вбивця почав ламати двері?",
+          "answer": "crowbar",
+          "found": false
+        }
+      ]
+    },
+    "fixed_with_overlap": {
+      "params": "150/50",
+      "chunks": 25,
+      "avg_distance": 145.28,
+      "context_recall": 0.2,
+      "details": [
+        {
+          "question": "У якому віці Медді втратила слух?",
+          "answer": "13",
+          "found": true
+        },
+        {
+          "question": "Як називається роман, над яким працює Медді?",
+          "answer": "midnight mass",
+          "found": false
+        },
+        {
+          "question": "Де відбулася світова прем'єра фільму?",
+          "answer": "south by southwest",
+          "found": false
+        },
+        {
+          "question": "Що Медді написала на дверях своєю кров'ю?",
+          "answer": "do it, coward",
+          "found": false
+        },
+        {
+          "question": "Яким предметом вбивця почав ламати двері?",
+          "answer": "crowbar",
+          "found": false
+        }
+      ]
+    },
+    "semantic": {
+      "params": "95 percentile",
+      "chunks": 3,
+      "avg_distance": 839.3333333333334,
+      "context_recall": 1.0,
+      "details": [
+        {
+          "question": "У якому віці Медді втратила слух?",
+          "answer": "13",
+          "found": true
+        },
+        {
+          "question": "Як називається роман, над яким працює Медді?",
+          "answer": "midnight mass",
+          "found": true
+        },
+        {
+          "question": "Де відбулася світова прем'єра фільму?",
+          "answer": "south by southwest",
+          "found": true
+        },
+        {
+          "question": "Що Медді написала на дверях своєю кров'ю?",
+          "answer": "do it, coward",
+          "found": true
+        },
+        {
+          "question": "Яким предметом вбивця почав ламати двері?",
+          "answer": "crowbar",
+          "found": true
+        }
+      ]
+    }
+  },
+  "comparison_table": [
+    {
+      "Strategy": "fixed_no_overlap",
+      "Params": "150/0",
+      "Chunks": 18,
+      "Avg Distance": "138.9444",
+      "Context Recall": "0.2"
+    },
+    {
+      "Strategy": "fixed_with_overlap",
+      "Params": "150/50",
+      "Chunks": 25,
+      "Avg Distance": "145.2800",
+      "Context Recall": "0.2"
+    },
+    {
+      "Strategy": "semantic",
+      "Params": "95 percentile",
+      "Chunks": 3,
+      "Avg Distance": "839.3333",
+      "Context Recall": "1.0"
+    }
+  ]
+}
